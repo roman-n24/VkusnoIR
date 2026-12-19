@@ -59,11 +59,11 @@ portfolio/
 
 ## Демо
 
-[Посмотреть сайт](https://your-username.github.io/your-repository/)
+[Посмотреть сайт](https://roman-n24.github.io/VkusnoIR/)
 
 ## Автор
 
-**Ваше имя**
+**Роман**
 
 ---
 
