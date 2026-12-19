@@ -1,0 +1,648 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио</title>
+
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/components.css">
+    <link rel="stylesheet" href="./styles/header.css">
+    <link rel="stylesheet" href="./styles/page.css">
+    <link rel="stylesheet" href="./styles/footer.css">
+
+    <script src="./app.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="header__container container">
+        <a class="header__logo" href="#home" aria-label="На главную">
+            Вкусно и <span>R.</span>
+        </a>
+
+        <nav class="navigation" aria-label="Основная навигация">
+            <ul class="navigation__list">
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#projects">Проекты</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#about">Обо мне</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#experience">Карта развития</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="navigation__link" href="#life">Вне учёбы</a>
+                </li>
+            </ul>
+        </nav>
+
+        <a class="header__contact" href="#contact">
+            Связаться <span aria-hidden="true">↗</span>
+        </a>
+    </div>
+</header>
+
+<main class="main">
+
+    <!-- Hero -->
+    <section class="hero section" id="home">
+        <div class="hero__container container">
+
+            <div class="hero__content">
+                <p class="hero__overline">
+                    <span class="hero__status"></span>
+                    Разработчик · Студент
+                </p>
+
+                <h1 class="hero__title">
+                    Привет, я Роман.
+                    <span>Создаю цифровые продукты.</span>
+                </h1>
+
+                <p class="hero__description">
+                    Изучаю программирование, разрабатываю веб-приложения
+                    и постоянно ищу новые возможности для развития.
+                    Здесь — моя история, проекты и достижения.
+                </p>
+
+                <div class="hero__actions">
+                    <a class="button button--primary" href="#projects">
+                        Смотреть проекты <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a class="button button--secondary" href="#about">
+                        Познакомиться
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero__media">
+                <img
+                        class="hero__image"
+                        src="./images/hero-portrait.webp"
+                        alt="Фотография Романа"
+                >
+                <span class="hero__image-caption">
+                        Не стоит ждать. Нужно действовать здесь и сейчас, взвесив последствия
+                </span>
+            </div>
+
+            <div class="hero__bottom">
+                <span class="hero__location">Россия · Санкт-Петербург</span>
+                <a class="hero__scroll" href="#projects">
+                    Листай ниже <span aria-hidden="true">↓</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects section" id="projects">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-heading__overline">01 / PORTFOLIO</span>
+                    <h2 class="section-heading__title">Избранные проекты<span>.</span></h2>
+                </div>
+
+                <p class="section-heading__description">
+                    Некоторые из проектов, над которыми я работал
+                    самостоятельно или в команде.
+                </p>
+            </div>
+
+            <div class="projects__grid">
+
+                <article class="project-card project-card--featured">
+                    <a class="project-card__image-link" href="https://github.com/roman-n24/clickoma" aria-label="Подробнее о Clickoma">
+                        <img
+                                class="project-card__image"
+                                src="./images/clickoma.png"
+                                alt="Интерфейс интернет-магазина Clickoma"
+                                loading="lazy"
+                        >
+                    </a>
+
+                    <div class="project-card__body">
+                        <div class="project-card__info">
+                            <div>
+                                <span class="project-card__category">WEB APPLICATION · 2025</span>
+                                <h3 class="project-card__title">Clickoma</h3>
+                                <p class="project-card__description">
+                                    SPA-интернет-магазин с авторизацией,
+                                    каталогом товаров, корзиной и оформлением заказов.
+                                </p>
+                            </div>
+
+                            <a class="project-card__link" href="#">
+                                Подробнее <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+
+                        <ul class="project-card__tags" aria-label="Технологии">
+                            <li>JavaScript</li>
+                            <li>Firebase</li>
+                            <li>Rollup</li>
+                            <li>HTML / CSS</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <a class="project-card__image-link" href="https://github.com/roman-n24/zvuk-hackathon" aria-label="Подробнее о ZvukHack">
+                        <img
+                                class="project-card__image"
+                                src="./images/zvukhack.jpg"
+                                alt="Интерфейс ZvukHack"
+                                loading="lazy"
+                        >
+                    </a>
+
+                    <div class="project-card__body">
+                        <div class="project-card__info">
+                            <div>
+                                <span class="project-card__category">WEB APPLICATION · 2026</span>
+                                <h3 class="project-card__title">ZvukHack</h3>
+                                <p class="project-card__description">
+                                    SPA-стриминговый-сервис с авторизацией,
+                                    вечеринкой и созданием групп.
+                                </p>
+                            </div>
+
+                            <a class="project-card__link" href="https://github.com/roman-n24/zvuk-hackathon">
+                                Подробнее <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+
+                        <ul class="project-card__tags" aria-label="Технологии">
+                            <li>JavaScript</li>
+                            <li>CSS</li>
+                            <li>HTML</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <a class="project-card__image-link" href="https://github.com/roman-n24/truck-repairs" aria-label="Подробнее о проекте">
+                        <img
+                                class="project-card__image"
+                                src="./images/truckrepairs.png"
+                                alt="Сайт мастерской по ремонту грузовых автомобилей"
+                                loading="lazy"
+                        >
+                    </a>
+
+                    <div class="project-card__body">
+                        <div class="project-card__info">
+                            <div>
+                                <span class="project-card__category">LANDING PAGE · 2024</span>
+                                <h3 class="project-card__title">Auto Service</h3>
+                                <p class="project-card__description">
+                                    Сайт для мастерской по ремонту грузовых автомобилей.
+                                </p>
+                            </div>
+
+                            <a class="project-card__link" href="#">
+                                Подробнее <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+
+                        <ul class="project-card__tags" aria-label="Технологии">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <a class="project-card__image-link" href="https://late-q.itch.io/wandering-room" aria-label="Подробнее о Wandering Room">
+                        <img
+                                class="project-card__image"
+                                src="./images/wandering-room.png"
+                                alt="Игра Wandering Room"
+                                loading="lazy"
+                        >
+                    </a>
+
+                    <div class="project-card__body">
+                        <div class="project-card__info">
+                            <div>
+                                <span class="project-card__category">GAME · 2023</span>
+                                <h3 class="project-card__title">Wandering Room</h3>
+                                <p class="project-card__description">
+                                    Моя первая игра
+                                </p>
+                            </div>
+
+                            <a class="project-card__link" href="https://late-q.itch.io/wandering-room">
+                                Подробнее <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+
+                        <ul class="project-card__tags" aria-label="Технологии">
+                            <li>Unity</li>
+                            <li>C#</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <a class="project-card__image-link" href="https://late-q.itch.io/jump-or-die" aria-label="Подробнее о Jump or Die">
+                        <img
+                                class="project-card__image"
+                                src="./images/jump-or-die.png"
+                                alt="Обложка игры Jump or Die"
+                                loading="lazy"
+                        >
+                    </a>
+
+                    <div class="project-card__body">
+                        <div class="project-card__info">
+                            <div>
+                                <span class="project-card__category">GAME · 2023</span>
+                                <h3 class="project-card__title">Jump or Die</h3>
+                                <p class="project-card__description">
+                                    Продолжение игры "Wandering Room"
+                                </p>
+                            </div>
+
+                            <a class="project-card__link" href="https://late-q.itch.io/jump-or-die">
+                                Подробнее <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+
+                        <ul class="project-card__tags" aria-label="Технологии">
+                            <li>Unity</li>
+                            <li>C#</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <a class="project-card__image-link" href="https://late-q.itch.io/five-night-at-bear" aria-label="Подробнее о One Night At Bear">
+                        <img
+                                class="project-card__image"
+                                src="./images/onab.png"
+                                alt="Обложка игры One Night At Bear"
+                                loading="lazy"
+                        >
+                    </a>
+
+                    <div class="project-card__body">
+                        <div class="project-card__info">
+                            <div>
+                                <span class="project-card__category">GAME · 2023</span>
+                                <h3 class="project-card__title">One Night At Bear</h3>
+                                <p class="project-card__description">
+                                    Урезанная копия игры FNAF
+                                </p>
+                            </div>
+
+                            <a class="project-card__link" href="https://late-q.itch.io/five-night-at-bear">
+                                Подробнее <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+
+                        <ul class="project-card__tags" aria-label="Технологии">
+                            <li>Unity</li>
+                            <li>C#</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-heading__overline">02 / ABOUT ME</span>
+                    <h2 class="section-heading__title">Немного обо мне<span>.</span></h2>
+                </div>
+            </div>
+
+            <div class="about__grid">
+                <div class="about__media">
+                    <img
+                            class="about__image"
+                            src="./images/about-photo.webp"
+                            alt="Роман"
+                            loading="lazy"
+                    >
+                </div>
+
+                <div class="about__content">
+                    <h3 class="about__subtitle">
+                        От первых строк кода до собственных проектов.
+                    </h3>
+
+                    <p class="about__text">
+                        Мой путь в программировании начался со случайного любопытства к видеоролику на ютубе
+                        про программирование, который случайно мне попался. Активно изучать программирование
+                        я начал ещё в 7 классе, и первым языком стал C#, который я освоил благодаря образовательным курсам.
+                    </p>
+
+                    <p class="about__text">
+                        Получив хорошую базу в ЯП C# я взялся за разработку игр так как я горел этим.
+                        Однако со временем я понял, что перспектив для дальнейшего развития в данной сфере нет,
+                        и, не получив никакой отдачи, принял решение остановить своё развитие в данной индустрии.
+                    </p>
+
+                    <p class="about__text">
+                        Однако, по случайному стечению обстоятельств в 9 классе (через полгода) мне достались качественные
+                        курсы по фронтенду от дяди, что дало мне заряд мотивации и поставило передо мной новую цель,
+                        благодаря чему впоследствии я смог заложить хороший фундамент в новой сфере.
+                    </p>
+
+                    <p class="about__text">
+                        На данный момент у меня есть уже хорошие проекты, однако это только начало моего пути,
+                        и мне ещё многое предстоит сделать.
+                    </p>
+
+                    <div class="about__signature">
+                        <span>Роман</span>
+                        <span>Обучающийся разработчик</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills">
+                <h3 class="skills__title">Стек технологий</h3>
+
+                <ul class="skills__list">
+                    <li class="skills__item">HTML5</li>
+                    <li class="skills__item">CSS3</li>
+                    <li class="skills__item">JavaScript</li>
+                    <li class="skills__item">Firebase</li>
+                    <li class="skills__item">Git</li>
+                    <li class="skills__item">Figma</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="experience section" id="experience">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-heading__overline">03 / EXPERIENCE</span>
+                    <h2 class="section-heading__title">Мой путь<span>.</span></h2>
+                </div>
+
+                <p class="section-heading__description">
+                    Важные этапы, которые сформировали мой опыт
+                    и помогли двигаться дальше.
+                </p>
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline__item">
+                    <span class="timeline__date">2023 — 2024</span>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Разработка игр</h3>
+                        <p class="timeline__description">
+                            Создание собственных игр на движке Unity, используя
+                            язык программирования C#.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline__item">
+                    <span class="timeline__date">2024 — NOW</span>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Веб-разработка</h3>
+                        <p class="timeline__description">
+                            Создание веб-проектов, изучение новых технологий,
+                            работа с заказами и развитие портфолио.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline__item">
+                    <span class="timeline__date">2026 — NOW</span>
+                    <div class="timeline__content">
+                        <h3 class="timeline__title">Высшее образование</h3>
+                        <p class="timeline__description">
+                            Обучение в университете "ГУАП" на направлении "Программная инженерия".
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="achievements">
+                <div class="achievements__heading">
+                    <h3 class="achievements__title">Достижения</h3>
+                    <p class="achievements__description">
+                        Результаты, которыми я горжусь.
+                    </p>
+                </div>
+
+                <div class="achievements__grid">
+
+                    <article class="achievement-card">
+                        <span class="achievement-card__number">01</span>
+                        <h4 class="achievement-card__title">10 лет в хоккее</h4>
+                        <p class="achievement-card__text">
+                            Многолетний спортивный опыт и дисциплина.
+                        </p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <span class="achievement-card__number">02</span>
+                        <h4 class="achievement-card__title">Собственные проекты</h4>
+                        <p class="achievement-card__text">
+                            Разработка и публикация собственных цифровых продуктов.
+                        </p>
+                    </article>
+
+                    <article class="achievement-card">
+                        <span class="achievement-card__number">03</span>
+                        <h4 class="achievement-card__title">Участие в командных соревнованиях</h4>
+                        <p class="achievement-card__text">
+                            Получение опыта коллективной работы.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Life outside coding -->
+    <section class="life section" id="life">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-heading__overline">04 / BEYOND CODING</span>
+                    <h2 class="section-heading__title">Не только код<span>.</span></h2>
+                </div>
+
+                <p class="section-heading__description">
+                    Важная часть моей жизни — тренировки, которые
+                    помогают развиваться за пределами интернета.
+                </p>
+            </div>
+
+            <div class="life__grid">
+
+                <article class="life-card life-card--large">
+                    <video class="video-hockey" controls>
+                        <source src="./videos/hockey.mp4" type="video/mp4">
+                    </video>
+                    <div class="life-card__content">
+                        <span class="life-card__category">SPORT</span>
+                        <h3 class="life-card__title">Hockey</h3>
+                        <p class="life-card__description">
+                            10 лет профессиональных занятий хоккеем.
+                            Спорт научил меня дисциплине и работе в команде.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="life-card">
+<!--                    <img-->
+<!--                            class="life-card__image"-->
+<!--                            src="./images/gym.jpg"-->
+<!--                            alt="Тренировка в спортивном зале"-->
+<!--                            loading="lazy"-->
+<!--                    >-->
+                    <video width="500" height="520" controls>
+                        <source src="./videos/gym-push.mp4" type="video/mp4">
+                    </video>
+                    <div class="life-card__content">
+                        <span class="life-card__category">FITNESS</span>
+                        <h3 class="life-card__title">Training</h3>
+                        <p class="life-card__description">
+                            Работа над собой и физической формой.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="life-card">
+                    <video width="500" height="380" controls>
+                        <source src="./videos/workout.mp4" type="video/mp4">
+                    </video>
+                    <div class="life-card__content">
+                        <span class="life-card__category">WORKOUT</span>
+                        <h3 class="life-card__title">Everyday life</h3>
+                        <p class="life-card__description">
+                            Тренировка на свежем воздухе.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Media -->
+    <section class="media section" id="media">
+        <div class="container">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-heading__overline">05 / MOMENTS</span>
+                    <h2 class="section-heading__title">Моменты<span>.</span></h2>
+                </div>
+
+                <p class="section-heading__description">
+                    Фотографии и видео из моей жизни.
+                </p>
+            </div>
+            <div class="media__grid">
+                <figure class="media__item media__item--large">
+                    <img
+                            src="./images/sportivnaya.webp"
+                            alt="Фотография из личного архива"
+                            loading="lazy"
+                    >
+                    <figcaption class="media__caption">
+                        Один из дней на Спортивной
+                    </figcaption>
+                </figure>
+                <figure class="media__item">
+                    <img
+                            src="./images/lexa-shashly.webp"
+                            alt="Личный момент"
+                            loading="lazy"
+                    >
+                    <figcaption class="media__caption">
+                        Отличный отдых на природе
+                    </figcaption>
+                </figure>
+                <figure class="media__item">
+                    <video class="video-shashly" controls>
+                        <source src="./videos/shashlyk.mp4" type="video/mp4">
+                    </video>
+                    <figcaption class="media__caption">
+                        Как мы с другом провожали лето в Екатеринбурге
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <span class="section-heading__overline">06 / GET IN TOUCH</span>
+            <div class="contact__content">
+                <h2 class="contact__title">
+                    Есть идея?
+                    <span>Давай обсудим.</span>
+                </h2>
+
+                <p class="contact__description">
+                    Всегда открыт к новым знакомствам,
+                    интересным проектам и возможностям.
+                </p>
+
+                <a class="button button--primary" href="mailto:rway.nugmanov@gmail.com">
+                    Написать мне <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <div class="contact__socials">
+                <a class="contact__social" href="https://github.com/roman-n24" target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+                <a class="contact__social" href="https://t.me/roman12411" target="_blank" rel="noopener noreferrer">
+                    Telegram ↗
+                </a>
+                <a class="contact__social" href="https://orcid.org/0009-0001-6582-2166" target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+                <a class="contact__social" href="mailto:rway.nugmanov@gmail.com">
+                    Email ↗
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="footer__container container">
+        <a class="footer__logo" href="#home">Вкусно и R.</a>
+        <p class="footer__copyright">
+            © 2026 Roman. Made with curiosity.
+        </p>
+        <a class="footer__top" href="#home">
+            Наверх ↑
+        </a>
+    </div>
+</footer>
+</body>
+</html>
